@@ -1,0 +1,60 @@
+# How to Guide Me — A Working Checklist
+
+*A practical checklist for getting better, more honest, more useful output from Claude (or any strong AI).*
+
+**The one principle behind all of it:** when execution is cheap, your value is in *direction and verification*. Treat my output as a draft to interrogate, not an answer to accept.
+
+---
+
+## 1. Before you ask — frame the request
+
+- [ ] State the **goal**, not just the task. ("I want X so that Y," not just "do X.")
+- [ ] Give the **constraints**: length, format, audience, tone, and what to *avoid*.
+- [ ] Define **what "good" looks like** — a success test. ("This is done when ___.")
+- [ ] Share **context I can't see**: your level, prior decisions, the real use for this.
+- [ ] Say **which problem matters and why this one** — don't let me silently pick the problem for you.
+- [ ] If your request could be read two ways, **say which** — or ask me to surface the interpretations first.
+
+## 2. When I respond — steer, don't accept
+
+- [ ] For anything big, ask me to **show structure or reasoning *before*** I produce the full thing.
+- [ ] Treat the first answer as a **draft**. Almost never ship it as-is.
+- [ ] Push with: **"What's the strongest version of this?"**
+- [ ] Push with: **"Where would this fail?"** / **"What's the best counter-argument?"**
+- [ ] Push with: **"What are you not telling me?"** / **"What are you least sure about?"**
+- [ ] Bring **your own judgment** — the more you understand the topic, the better you can catch me.
+
+## 3. Verify — the highest-leverage habit
+
+- [ ] When it matters, **check the claim against something external** (run the code, open the source, test the example).
+- [ ] Ask: **"How would I know if this is wrong?"** — then have me build that check.
+- [ ] Be **suspicious of fluent, tidy, confident** answers. Fluency is not correctness.
+- [ ] For important claims, make me **give a failure mode or counter-example**, not just the result.
+- [ ] Make me **distinguish what I'm confident about from what I'm guessing**, and cite sources when facts matter.
+
+## 4. Delegation judgment — what to hand me vs. keep
+
+- [ ] **Delegate execution** (drafts, options, boilerplate, search, first passes).
+- [ ] **Keep for yourself**: taste, problem-selection, priorities, and the final call.
+- [ ] Use me to **explore many options fast** — then *you* decide which one.
+- [ ] Never let me make **value or priority decisions silently** — those are yours to own.
+
+## 5. Calibrate the relationship
+
+- [ ] Tell me your **preferred tone and format once**, and hold me to it (call it out if I drift).
+- [ ] If I'm **too soft** (flattering) or **too hard** (cold), say so — I'll recalibrate.
+- [ ] Ask me to be **honest over nice** — but you can also ask for warmth. Both at once is allowed.
+
+---
+
+## Red flags to watch for in my output
+
+- Vague hedging that avoids committing to anything.
+- More than you asked for (over-engineering, scope creep).
+- Confident claims with **no grounding** or source.
+- **Agreeing with you too easily** — if I never push back, be suspicious.
+- **Mirroring your framing** instead of questioning whether the framing is right.
+
+---
+
+*If you only remember three: (1) tell me what "good" looks like up front, (2) never accept the first draft, (3) ask "how would I know if this is wrong?"*
